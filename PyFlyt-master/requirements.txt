@@ -1,0 +1,5 @@
+gymnasium==1.0.0
+numpy<2
+numba
+pybullet==3.2.5
+PyYAML
